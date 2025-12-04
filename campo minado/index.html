@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campo Minado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Tela de Perfil -->
+    <div id="profile-screen" class="screen active">
+        <div class="profile-container">
+            <h1>Campo Minado</h1>
+            <div class="profile-form">
+                <h2>Criar Perfil</h2>
+                <input type="text" id="player-name" placeholder="Digite seu nome" maxlength="20">
+                <button id="start-game-btn">Iniciar Jogo</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tela do Jogo -->
+    <div id="game-screen" class="screen">
+        <div class="game-container">
+            <div class="game-header">
+                <h1>Campo Minado</h1>
+                <div class="player-info">
+                    <span>Jogador: </span>
+                    <span id="current-player">-</span>
+                </div>
+            </div>
+            
+            <div class="game-content">
+                <div class="main-game">
+                    <div class="game-info">
+                        <div class="info-item">
+                            <span>Minas: </span>
+                            <span id="mine-count">10</span>
+                        </div>
+                        <div class="info-item">
+                            <span>Tempo: </span>
+                            <span id="timer">0</span>
+                        </div>
+                        <button id="reset-btn">Novo Jogo</button>
+                    </div>
+
+                    <div class="difficulty">
+                        <button class="diff-btn active" data-difficulty="beginner">Iniciante</button>
+                        <button class="diff-btn" data-difficulty="intermediate">Intermediário</button>
+                        <button class="diff-btn" data-difficulty="expert">Especialista</button>
+                    </div>
+
+                    <div class="board-container">
+                        <div id="game-board"></div>
+                    </div>
+
+                    <div class="game-status" id="game-status"></div>
+                </div>
+
+                <div class="last-players-sidebar">
+                    <h3>Último Jogador</h3>
+                    <div id="last-player" class="last-player">-</div>
+                    <div class="players-history">
+                        <h4>Histórico Recente</h4>
+                        <ul id="players-list"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <script src="PlayerManager.js"></script>
+    <script src="ScreenManager.js"></script>
+    <script src="GameTimer.js"></script>
+    <script src="GameDisplay.js"></script>
+    <script src="BoardManager.js"></script>
+    <script src="EventManager.js"></script>
+    <script src="Minesweeper.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
